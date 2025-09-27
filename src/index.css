@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+
+
+/* --------- Theme Definition --------- */
+@theme {
+  /* Primary / Accent Colors */
+  --color-primary: #3B82F6;        /* blue accent */
+  --color-primary-hover: #2563EB;
+
+  /* Sidebar */
+  --color-sidebar-bg: #111827;
+  --color-sidebar-text: #D1D5DB;
+
+  /* Table Header */
+  --color-header-bg: #0F172A;
+  --color-header-text: #EDE9FE;
+
+  /* Pagination */
+  --color-pagination-bg: #1E293B;
+  --color-pagination-text: #CBD5E1;
+
+  /* Optional secondary / alternative accent */
+  --color-secondary: #9333EA;
+  --color-secondary-hover: #7E22CE;
+}
+
+/* --------- Utility Classes --------- */
+.bg-primary { background-color: var(--color-primary); }
+.hover\:bg-primary-hover:hover { background-color: var(--color-primary-hover); }
+.text-primary-btn { color: #FFFFFF; }
+
+.bg-sidebar { background-color: var(--color-sidebar-bg); }
+.text-sidebar { color: var(--color-sidebar-text); }
+
+.bg-header { background-color: var(--color-header-bg); }
+.text-header { color: var(--color-header-text); }
+
+.bg-pagination { background-color: var(--color-pagination-bg); }
+.text-pagination { color: var(--color-pagination-text); }
+
+.bg-secondary { background-color: var(--color-secondary); }
+.hover\:bg-secondary-hover:hover { background-color: var(--color-secondary-hover); }
